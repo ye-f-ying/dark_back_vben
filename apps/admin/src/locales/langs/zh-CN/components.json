@@ -1,0 +1,8 @@
+{
+  "image_captcha": {
+    "placeholder": "请输入验证码1",
+    "placeholderTip": "验证码不能为空",
+    "alt_text": "图片验证码",
+    "image_title": "点击刷新验证码"
+  }
+}
